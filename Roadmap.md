@@ -9,7 +9,7 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 ## Underway
 * C++ Particle System [TheStolenBattenberg]
 
-## Short Term Goals
+## Priority
 * BSP Trees
 * Frustum Culling
 * Occlusion Culling
@@ -17,7 +17,7 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 * Texture Atlas
 * MPM Format Completion
 
-## Medium Term Goals
+## Important
 * MPM Exporter/Importer (Blender, other editors)
 * MPM Loader
 * Skeletal Animation
@@ -27,7 +27,7 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 * Vertex Buffers
 * Advanced Cameras
 
-## Long Term Goals
+## Long Term
 * Various other 3D formats
 * Resource Archive
 * Audio Extension
