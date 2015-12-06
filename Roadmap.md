@@ -41,6 +41,6 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
     * Normal Mapping
     * Shadow Mapping
     * Light Mapping
-* Engine Design Tool (Level Editor, Material Editor, Object Editor, Model Editor... A big one.)
+* Engine Design Tool (Level Editor, Material Editor, Object Editor, Model Editor)
 * Documentation & Examples
 * Engine Tech Demo
