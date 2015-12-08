@@ -26,6 +26,8 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 * Data Buffers
 * Vertex Buffers
 * Advanced Cameras
+* Navmesh
+* 3D Pathfinding
 
 ## Long Term
 * Various other 3D formats
