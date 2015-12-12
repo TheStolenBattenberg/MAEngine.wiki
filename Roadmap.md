@@ -8,6 +8,7 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 
 ## Underway
 * C++ Particle System [TheStolenBattenberg]
+* MPM Format Completion [Keba]
 
 ## Priority
 * BSP Trees
@@ -15,7 +16,6 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 * Occlusion Culling
 * Model Batching
 * Texture Atlas
-* MPM Format Completion
 
 ## Important
 * MPM Exporter/Importer (Blender, other editors)
