@@ -9,6 +9,7 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 ## Underway
 * C++ Particle System [TheStolenBattenberg]
 * MPM Format Completion [Keba]
+* Navmesh / 3D Pathfinding [TickleForce]
 
 ## Priority
 * BSP Trees
@@ -24,8 +25,6 @@ If a developer is working on a task listed in the roadmap, move it from it's cat
 * Terrain Renderer
 * Deferred Rendering
 * Advanced Cameras
-* Navmesh
-* 3D Pathfinding
 
 ## Long Term
 * Various other 3D formats
