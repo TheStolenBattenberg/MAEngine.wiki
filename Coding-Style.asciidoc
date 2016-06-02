@@ -1,0 +1,13 @@
+In order to keep our sanity while working on the engine, a coding style has been decided upon for ease of read and productivity. Examples have been put below, but for anyone who is used to 
+
+## Bracing
+Either on-line or next-line formatting.
+
+## Types
+Use the defined types in 'Types.h', it helps things keep consistent.
+
+## Variables
+Prefix your variables with 'g_' for global, and 'm_' for member if it's not temporary.
+
+## Functions
+Don't do single line function declarations. Code should always follow on the line below.
